@@ -1,0 +1,54 @@
+# Config file for the Save Anywhere mod for Majora's Mask: Recompiled.
+
+[manifest]
+
+id = "mm_recomp_save_anywhere"
+version = "1.0.0"
+display_name = "Save Anywhere"
+
+description = """
+Save your game at any moment with a button combo (default: hold L and R together).
+
+The save goes into the autosave/owl save slot. When you load it, Link is put back in the same area, \
+at the same spot and facing the same way. Items, flags, day and time are kept. Enemies and objects in the \
+room reset, like when you walk into it.
+
+If you are in the air, swimming, on a moving platform or riding Epona, the last spot where you were standing \
+on solid ground is used. In a grotto, you return to just outside it.
+
+Change the button combo in this mod's settings."""
+
+short_description = "Save at any moment and load back at the same spot."
+
+authors = [ "kftn-1911" ]
+
+game_id = "mm"
+
+minimum_recomp_version = "1.2.2"
+
+dependencies = [
+]
+
+optional_dependencies = [
+]
+
+native_libraries = [
+]
+
+[inputs]
+
+elf_path = "build/mod.elf"
+mod_filename = "mm_recomp_save_anywhere"
+
+func_reference_syms_file = "Zelda64RecompSyms/mm.us.rev1.syms.toml"
+data_reference_syms_files = [ "Zelda64RecompSyms/mm.us.rev1.datasyms.toml", "Zelda64RecompSyms/mm.us.rev1.datasyms_static.toml" ]
+
+additional_files = [ ]
+
+[[manifest.config_options]]
+id = "save_combo"
+name = "Save Button Combo"
+description = "Hold these buttons together to save. L also toggles the minimap, so combos with L may flip it."
+type = "Enum"
+options = [ "L + R", "L + D-Pad Down", "L + Z", "R + D-Pad Up" ]
+default = "L + R"
