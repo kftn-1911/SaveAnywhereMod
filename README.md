@@ -2,6 +2,8 @@
 
 A mod for [Zelda 64: Recompiled](https://github.com/Zelda64Recomp/Zelda64Recomp) (Majora's Mask) that lets you **save at any moment** and **load back at the same spot**.
 
+> **Made with AI:** this mod's code, build setup and README were written with the help of an AI coding assistant (Claude by Anthropic).
+
 ## How to use
 
 Hold **L + R** together during gameplay. You'll hear a confirm sound and see the owl save icon in the bottom-right corner.
